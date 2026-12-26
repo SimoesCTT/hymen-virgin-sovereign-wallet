@@ -37,3 +37,12 @@ Invite every non-friend reactor to follow. Never invite personal friends.
 ## Honest limits (say them first, it builds trust)
 Custody vault only - does not send/receive/trade. Lose the password, lose
 the vault; paper backup still matters. On-phone test pending Americo.
+
+## Live links (verified 2026-12-26)
+- Page: https://simoesctt.github.io/hymen-virgin-sovereign-wallet/
+- Repo: https://github.com/SimoesCTT/hymen-virgin-sovereign-wallet
+- APK: https://github.com/SimoesCTT/hymen-virgin-sovereign-wallet/releases/download/v1.0.0/hymen-virgin-sovereign-wallet-1.0.0.apk
+- Linux: https://github.com/SimoesCTT/hymen-virgin-sovereign-wallet/releases/download/v1.0.0/hymen-wallet-linux-x86_64
+- Parent to market heavily: FB Systems/AERA, Threads, IG, X @CCT_OS,
+  AI Lounge (GitHub/free), Reddit privacy/self-custody rooms. Invite
+  non-friend reactors only. Stripe/Payhip Pro US$9 links still to wire.
