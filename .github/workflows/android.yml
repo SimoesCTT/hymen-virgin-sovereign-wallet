@@ -66,7 +66,7 @@ jobs:
         with:
           files: dist/*
           body: |
-            HYMEN Virgin Sovereign Wallet 1.0.0 - virgin: untouched by any network; hymen: your keys, your device.
+            HYMEN Virgin Sovereign Wallet 1.0.0 - unbroken, untouched, sovereign.
             Offline encrypted vault for seed phrases, private keys, passwords and recovery notes. Android (Kotlin + Rust core, no internet permission) and Linux CLI, same vault format. No cloud, no account, no trading - custody only.
             Free: 10 entries. Pro US$9/month: unlimited entries - email amexsimoes@gmail.com to subscribe, unlock code arrives by email.
             WARNING: lose the password and the vault cannot be recovered by anyone. Keep a paper backup of anything irreplaceable.
