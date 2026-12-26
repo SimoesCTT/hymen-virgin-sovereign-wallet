@@ -1,0 +1,22 @@
+[package]
+name = "sovereign-virgin-wallet"
+version = "1.0.0"
+edition = "2021"
+description = "Sovereign Virgin Wallet - offline encrypted vault for seed phrases, keys and passwords. No cloud, no network, no trading. Rust core, Kotlin Android, Linux CLI. Pro US$9/month."
+license = "LicenseRef-Source-Available-1.0"
+homepage = "https://simoesctt.github.io/sovereign-virgin-wallet/"
+repository = "https://github.com/SimoesCTT/sovereign-virgin-wallet"
+keywords = ["wallet","vault","offline","encryption","self-custody"]
+categories = ["command-line-utilities","cryptography"]
+
+[[bin]]
+name = "virgin-wallet"
+path = "src/main.rs"
+
+[dependencies]
+virgin-wallet-core = { path = "core" }
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
