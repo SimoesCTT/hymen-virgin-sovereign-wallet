@@ -1,4 +1,4 @@
 pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
 dependencyResolutionManagement { repositories { google(); mavenCentral() } }
-rootProject.name = "sovereign-virgin-wallet"
+rootProject.name = "hymn-virgin-wallet"
 include(":app")

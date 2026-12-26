@@ -1,8 +1,8 @@
-# Sovereign Virgin Wallet
+# Hymn Virgin Wallet
 
-![Sovereign Virgin Wallet](docs/cover.png)
+![Hymn Virgin Wallet](docs/cover.png)
 
-**Virgin: untouched by any network. Sovereign: your keys, your device.**
+**Virgin: untouched by any network. Hymn: your keys, your device.**
 
 An offline, encrypted vault for the secrets you already hold - seed phrases,
 private keys, passwords and recovery notes. Android app (Kotlin + Rust core)
@@ -17,7 +17,7 @@ and a Linux CLI from the same Rust vault engine.
   derivation, ChaCha20 encryption, HMAC-SHA256 encrypt-then-MAC integrity.
   The Rust core is std-only with zero dependencies, so the entire crypto
   path is auditable in `core/src/lib.rs`.
-- **Same vault format** on phone and Linux: back up the encrypted `.svw`
+- **Same vault format** on phone and Linux: back up the encrypted `.hvw`
   file anywhere; it still needs your password.
 
 ## Custody warning - read this
@@ -40,21 +40,21 @@ scam, full stop.
 
 ```sh
 cargo build --release
-./target/release/virgin-wallet init
-printf 'alpha bravo charlie ...' | ./target/release/virgin-wallet add "Cold seed" seed-phrase
-./target/release/virgin-wallet list
-./target/release/virgin-wallet show "Cold seed"
-./target/release/virgin-wallet backup ~/vault-backup.svw
-./target/release/virgin-wallet unlock SVWyyyymm-XXXX-XXXX-XXXX
+./target/release/hymn-wallet init
+printf 'alpha bravo charlie ...' | ./target/release/hymn-wallet add "Cold seed" seed-phrase
+./target/release/hymn-wallet list
+./target/release/hymn-wallet show "Cold seed"
+./target/release/hymn-wallet backup ~/vault-backup.hvw
+./target/release/hymn-wallet unlock HVWyyyymm-XXXX-XXXX-XXXX
 ```
 
-Password via prompt or `SVW_PASSWORD`; vault path via `--vault` or
-`SVW_VAULT` (default `~/.sovereign-virgin-wallet/vault.svw`, mode 0600).
+Password via prompt or `HVW_PASSWORD`; vault path via `--vault` or
+`HVW_VAULT` (default `~/.hymn-virgin-wallet/vault.hvw`, mode 0600).
 
 ## Android
 
 Download the signed APK from
-[Releases](https://github.com/SimoesCTT/sovereign-virgin-wallet/releases).
+[Releases](https://github.com/SimoesCTT/hymn-virgin-wallet/releases).
 The app locks itself when you leave it, and `allowBackup` is off so Android
 cloud backup cannot copy your vault.
 

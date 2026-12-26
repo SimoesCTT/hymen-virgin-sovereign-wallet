@@ -2,7 +2,7 @@ package com.simoesctt.virginwallet
 
 /** JNI bridge to the Rust vault core. All cryptography lives in Rust. */
 object RustCore {
-    init { System.loadLibrary("virgin_wallet_core") }
+    init { System.loadLibrary("hymn_wallet_core") }
     external fun nativeCreate(path: String, password: String): String
     external fun nativeList(path: String, password: String): String
     external fun nativeAdd(path: String, password: String, title: String, kind: String,
@@ -18,7 +18,7 @@ object VaultRules {
     const val SUPPORT_EMAIL = "amexsimoes@gmail.com"
     fun canAdd(entryCount: Int, pro: Boolean): Boolean = pro || entryCount < FREE_ENTRY_LIMIT
     fun upsell(): String =
-        "Free limit reached: $FREE_ENTRY_LIMIT entries. Sovereign Virgin Wallet Pro is " +
+        "Free limit reached: $FREE_ENTRY_LIMIT entries. Hymn Virgin Wallet Pro is " +
         "US\$9/month for unlimited entries. Email $SUPPORT_EMAIL to subscribe; " +
         "your unlock code arrives by email."
 }

@@ -1,12 +1,12 @@
 [package]
-name = "virgin-wallet-core"
+name = "hymn-wallet-core"
 version = "1.0.0"
 edition = "2021"
-description = "Sovereign Virgin Wallet Rust core: offline encrypted vault (PBKDF2 + ChaCha20 + HMAC-SHA256), std only."
+description = "Hymn Virgin Wallet Rust core: offline encrypted vault (PBKDF2 + ChaCha20 + HMAC-SHA256), std only."
 license = "LicenseRef-Source-Available-1.0"
 
 [lib]
-name = "virgin_wallet_core"
+name = "hymn_wallet_core"
 crate-type = ["cdylib", "rlib"]
 
 [features]

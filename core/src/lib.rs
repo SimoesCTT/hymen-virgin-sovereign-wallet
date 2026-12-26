@@ -1,10 +1,10 @@
-//! Sovereign Virgin Wallet core: an offline, encrypted vault.
-//! "Virgin" = untouched by any network. "Sovereign" = your keys, your device,
+//! Hymn Virgin Wallet core: an offline, encrypted vault.
+//! "Virgin" = untouched by any network. "Hymn" = your keys, your device,
 //! nobody else's cloud. This is a custody vault for secrets you already hold
 //! (seed phrases, private keys, passwords, recovery notes). It does NOT trade,
 //! send, receive, price or move any asset, and it never touches a network.
 //!
-//! Format SVW1: magic | salt(16) | nonce(12) | iterations(u32 LE) |
+//! Format HVW1: magic | salt(16) | nonce(12) | iterations(u32 LE) |
 //! ChaCha20 ciphertext | HMAC-SHA256(header|ciphertext).
 //! Key: PBKDF2-HMAC-SHA256(password, salt, iterations), split into
 //! encryption and MAC keys by labelled HMAC. Encrypt-then-MAC.
@@ -20,7 +20,7 @@ use std::path::Path;
 
 pub const FREE_ENTRY_LIMIT: usize = 10;
 pub const DEFAULT_ITERATIONS: u32 = 210_000;
-const MAGIC: &[u8; 4] = b"SVW1";
+const MAGIC: &[u8; 4] = b"HVW1";
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Entry {
@@ -206,7 +206,7 @@ impl Vault {
         }
         if !pro && self.entries.len() >= FREE_ENTRY_LIMIT {
             return Err(format!(
-                "Free limit reached: {} entries. Sovereign Virgin Wallet Pro is US$9/month for unlimited entries, tags and multiple vaults. Email amexsimoes@gmail.com to subscribe; your unlock code arrives by email.",
+                "Free limit reached: {} entries. Hymn Virgin Wallet Pro is US$9/month for unlimited entries, tags and multiple vaults. Email amexsimoes@gmail.com to subscribe; your unlock code arrives by email.",
                 FREE_ENTRY_LIMIT));
         }
         self.entries.push(entry);
@@ -245,8 +245,8 @@ pub fn encrypt_vault_iters(vault: &Vault, password: &str, iterations: u32) -> Re
     let mut nonce = [0u8; 12];
     nonce.copy_from_slice(&nonce_vec);
     let master = pbkdf2(password.as_bytes(), &salt, iterations);
-    let enc_key = hmac_sha256(&master, b"SVW1 encryption key");
-    let mac_key = hmac_sha256(&master, b"SVW1 mac key");
+    let enc_key = hmac_sha256(&master, b"HVW1 encryption key");
+    let mac_key = hmac_sha256(&master, b"HVW1 mac key");
     let mut header = Vec::new();
     header.extend_from_slice(MAGIC);
     header.extend_from_slice(&salt);
@@ -265,7 +265,7 @@ pub fn encrypt_vault_iters(vault: &Vault, password: &str, iterations: u32) -> Re
 
 pub fn decrypt_vault(data: &[u8], password: &str) -> Result<Vault, String> {
     if data.len() < 4 + 16 + 12 + 4 + 32 || &data[0..4] != MAGIC {
-        return Err("not a Sovereign Virgin Wallet vault file".into());
+        return Err("not a Hymn Virgin Wallet vault file".into());
     }
     let salt = &data[4..20];
     let mut nonce = [0u8; 12];
@@ -275,8 +275,8 @@ pub fn decrypt_vault(data: &[u8], password: &str) -> Result<Vault, String> {
     let cipher = &data[36..data.len()-32];
     let mac = &data[data.len()-32..];
     let master = pbkdf2(password.as_bytes(), salt, iterations);
-    let enc_key = hmac_sha256(&master, b"SVW1 encryption key");
-    let mac_key = hmac_sha256(&master, b"SVW1 mac key");
+    let enc_key = hmac_sha256(&master, b"HVW1 encryption key");
+    let mac_key = hmac_sha256(&master, b"HVW1 mac key");
     let expected = hmac_sha256(&mac_key, &data[..data.len()-32]);
     if !ct_eq(&expected, mac) {
         return Err("wrong password or vault has been tampered with".into());
@@ -405,7 +405,7 @@ mod tests {
     #[test]
     fn pro_code_hashes_present_and_garbage_rejected() {
         assert!(pro::PRO_CODE_HASHES.len() >= 24);
-        assert!(verify_pro_code("SVW202612-XXXX-XXXX-XXXX", "202612").is_none());
+        assert!(verify_pro_code("HVW202612-XXXX-XXXX-XXXX", "202612").is_none());
         assert!(verify_pro_code("", "202612").is_none());
     }
 

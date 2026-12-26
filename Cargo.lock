@@ -3,12 +3,12 @@
 version = 4
 
 [[package]]
-name = "sovereign-virgin-wallet"
+name = "hymn-virgin-wallet"
 version = "1.0.0"
 dependencies = [
- "virgin-wallet-core",
+ "hymn-wallet-core",
 ]
 
 [[package]]
-name = "virgin-wallet-core"
+name = "hymn-wallet-core"
 version = "1.0.0"

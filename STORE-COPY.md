@@ -1,11 +1,11 @@
-# Sovereign Virgin Wallet - store copy
+# Hymn Virgin Wallet - store copy
 
-Title: Sovereign Virgin Wallet - Offline Encrypted Vault
+Title: Hymn Virgin Wallet - Offline Encrypted Vault
 Price: Free download; Pro US$9/month (Stripe/Payhip links to be wired by parent browser task)
 Support: amexsimoes@gmail.com
 Cover: docs/payhip-cover.png
 
-Virgin: untouched by any network. Sovereign: your keys, your device.
+Virgin: untouched by any network. Hymn: your keys, your device.
 
 An offline encrypted vault for seed phrases, private keys, passwords and
 recovery notes. Android + Linux, same Rust vault engine. No cloud, no
