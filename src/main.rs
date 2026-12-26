@@ -1,4 +1,4 @@
-//! Hymn Virgin Wallet - Linux CLI.
+//! HYMEN Virgin Sovereign Wallet - Linux CLI.
 //! Offline encrypted vault. No network code exists in this program at all.
 
 use std::env;
@@ -6,7 +6,7 @@ use std::fs;
 use std::io::{self, BufRead, Read, Write};
 use std::path::PathBuf;
 use std::process::ExitCode;
-use hymn_wallet_core::{load_vault, save_vault, verify_pro_code, Entry, Vault, FREE_ENTRY_LIMIT};
+use hymen_wallet_core::{load_vault, save_vault, verify_pro_code, Entry, Vault, FREE_ENTRY_LIMIT};
 
 const SUPPORT: &str = "amexsimoes@gmail.com";
 
@@ -14,14 +14,14 @@ fn vault_path(args: &[String]) -> PathBuf {
     if let Some(i) = args.iter().position(|a| a == "--vault") {
         if let Some(p) = args.get(i + 1) { return PathBuf::from(p); }
     }
-    if let Ok(p) = env::var("HVW_VAULT") { return PathBuf::from(p); }
+    if let Ok(p) = env::var("HVSW_VAULT") { return PathBuf::from(p); }
     let home = env::var("HOME").unwrap_or_else(|_| ".".into());
-    PathBuf::from(home).join(".hymn-virgin-wallet").join("vault.hvw")
+    PathBuf::from(home).join(".hymen-virgin-sovereign-wallet").join("vault.hvsw")
 }
 
 fn pro_marker() -> PathBuf {
     let home = env::var("HOME").unwrap_or_else(|_| ".".into());
-    PathBuf::from(home).join(".hymn-virgin-wallet").join("pro-until.txt")
+    PathBuf::from(home).join(".hymen-virgin-sovereign-wallet").join("pro-until.txt")
 }
 
 fn today_yyyymm() -> String {
@@ -48,7 +48,7 @@ fn is_pro() -> bool {
 }
 
 fn password(prompt: &str) -> Result<String, String> {
-    if let Ok(p) = env::var("HVW_PASSWORD") { return Ok(p); }
+    if let Ok(p) = env::var("HVSW_PASSWORD") { return Ok(p); }
     eprint!("{} (input is visible - use a private terminal): ", prompt);
     io::stderr().flush().ok();
     let mut line = String::new();
@@ -57,9 +57,9 @@ fn password(prompt: &str) -> Result<String, String> {
 }
 
 fn usage() {
-    println!("Hymn Virgin Wallet 1.0.0 - offline encrypted vault. No cloud. No network. No trading.");
+    println!("HYMEN Virgin Sovereign Wallet 1.0.0 - offline encrypted vault. No cloud. No network. No trading.");
     println!();
-    println!("Usage: hymn-wallet [--vault PATH] <command>");
+    println!("Usage: hymen-wallet [--vault PATH] <command>");
     println!("  init                 Create a new vault");
     println!("  add TITLE KIND       Add an entry; secret is read from stdin");
     println!("                       KIND: seed-phrase | private-key | password | note | other");
@@ -72,7 +72,7 @@ fn usage() {
     println!("  unlock CODE          Activate Pro (US$9/month) with an emailed code");
     println!("  status               Vault path, Pro state, limits");
     println!();
-    println!("Password: HVW_PASSWORD env var, or prompted. Vault: HVW_VAULT or ~/.hymn-virgin-wallet/vault.hvw");
+    println!("Password: HVSW_PASSWORD env var, or prompted. Vault: HVSW_VAULT or ~/.hymen-virgin-sovereign-wallet/vault.hvsw");
     println!("Free: {} entries. Pro US$9/month: unlimited entries. Subscribe: {}", FREE_ENTRY_LIMIT, SUPPORT);
     println!();
     println!("WARNING: self-custody means exactly that. Lose the password and the vault");
@@ -183,7 +183,7 @@ fn run() -> Result<(), String> {
                 None => Err(format!("code not recognised or expired. Pro is US$9/month; subscribe via {}", SUPPORT)),
             }
         }
-        other => Err(format!("unknown command '{}' - try: hymn-wallet help", other)),
+        other => Err(format!("unknown command '{}' - try: hymen-wallet help", other)),
     }
 }
 

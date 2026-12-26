@@ -1,28 +1,28 @@
-# Hymn Virgin Wallet - marketing pack (post heavily, benchmark-led)
+# HYMEN Virgin Sovereign Wallet - marketing pack (post heavily, benchmark-led)
 
-Hook: **Sing it. Don't send it.** A hymn to untouched keys.
-Virgin: untouched by any network. Hymn: the song you keep, never broadcast.
+Hook: **Unbroken. Untouched. Sovereign.** The unbroken seal on your keys.
+Virgin: untouched by any network. HYMEN: the seal never broken, the keys never broadcast.
 
 ## One-liner
-Hymn Virgin Wallet is an offline encrypted vault for seed phrases, private
+HYMEN Virgin Sovereign Wallet is an offline encrypted vault for seed phrases, private
 keys and passwords. Android holds no internet permission. Linux CLI contains
 no network code. No cloud, no account, no trading. Custody only.
 Free 10 entries, Pro US$9/month unlimited.
-https://simoesctt.github.io/hymn-virgin-wallet/
+https://simoesctt.github.io/hymen-virgin-sovereign-wallet/
 
 ## Posts (rotate, varied openings)
-1. Your seed phrase has met more servers than you have. Hymn Virgin Wallet
+1. Your seed phrase has met more servers than you have. HYMEN Virgin Sovereign Wallet
    never meets one: no internet permission on Android, no network code on
    Linux, PBKDF2+ChaCha20+HMAC in auditable std-only Rust. Free to start.
 2. 210,000 PBKDF2 iterations. ChaCha20. HMAC-SHA256 encrypt-then-MAC.
    Zero dependencies. Zero cloud. Zero trading. That's the whole pitch -
-   custody, sung quietly, offline.
+   custody, sealed quietly, offline.
 3. Exchanges get hacked. Clouds get subpoenaed. A vault that cannot reach
-   the network cannot be reached by it. Hymn Virgin Wallet, Android + Linux,
+   the network cannot be reached by it. HYMEN Virgin Sovereign Wallet, Android + Linux,
    same encrypted file.
 4. No account to breach. No server to leak. No support agent will ever ask
-   for your seed phrase - and with Hymn, nobody needs to. Your keys, your
-   device, your hymn.
+   for your seed phrase - and with HYMEN, nobody needs to. Your keys, your
+   device, your seal.
 5. Built in Rust, Kotlin on Android, CLI on Linux. Wrong password? Rejected.
    Tampered file? Detected. Network call? There is none to make.
 6. Free: 10 secrets, full encryption. Pro US$9/month: unlimited. Unlock code

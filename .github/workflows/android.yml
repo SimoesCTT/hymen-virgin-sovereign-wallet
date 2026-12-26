@@ -52,13 +52,13 @@ jobs:
       - name: Package
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/*.apk dist/hymn-virgin-wallet-1.0.0.apk
-          cp target/release/hymn-wallet dist/hymn-wallet-linux-x86_64
+          cp app/build/outputs/apk/release/*.apk dist/hymen-virgin-sovereign-wallet-1.0.0.apk
+          cp target/release/hymen-wallet dist/hymen-wallet-linux-x86_64
           sha256sum dist/* | tee dist/SHA256SUMS.txt
           ls -lh dist/
       - uses: actions/upload-artifact@v4
         with:
-          name: hymn-virgin-wallet
+          name: hymen-virgin-sovereign-wallet
           path: dist/
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/v')
@@ -66,7 +66,7 @@ jobs:
         with:
           files: dist/*
           body: |
-            Hymn Virgin Wallet 1.0.0 - virgin: untouched by any network; hymn: your keys, your device.
+            HYMEN Virgin Sovereign Wallet 1.0.0 - virgin: untouched by any network; hymen: your keys, your device.
             Offline encrypted vault for seed phrases, private keys, passwords and recovery notes. Android (Kotlin + Rust core, no internet permission) and Linux CLI, same vault format. No cloud, no account, no trading - custody only.
             Free: 10 entries. Pro US$9/month: unlimited entries - email amexsimoes@gmail.com to subscribe, unlock code arrives by email.
             WARNING: lose the password and the vault cannot be recovered by anyone. Keep a paper backup of anything irreplaceable.

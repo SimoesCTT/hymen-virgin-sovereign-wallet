@@ -13,7 +13,7 @@ import java.util.Date
 import java.util.Locale
 
 /**
- * Hymn Virgin Wallet - offline encrypted vault.
+ * HYMEN Virgin Sovereign Wallet - offline encrypted vault.
  * No internet permission, no account, no cloud, no trading.
  * All cryptography is in the Rust core (PBKDF2 + ChaCha20 + HMAC-SHA256).
  */
@@ -52,7 +52,7 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        vaultFile = File(filesDir, "vault.hvw")
+        vaultFile = File(filesDir, "vault.hvsw")
         root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL; setBackgroundColor(bg); setPadding(48, 48, 48, 48)
         }
@@ -64,8 +64,8 @@ class MainActivity : Activity() {
     private fun showLocked() {
         password = null
         root.removeAllViews()
-        root.addView(label("Hymn Virgin Wallet", 28f, gold))
-        root.addView(label("Virgin: untouched by any network. Hymn: your keys, your device. " +
+        root.addView(label("HYMEN Virgin Sovereign Wallet", 28f, gold))
+        root.addView(label("Unbroken. Untouched. Sovereign. Virgin: untouched by any network; sovereign: your keys, your device. " +
             "An offline encrypted vault for seed phrases, private keys and passwords. " +
             "No cloud, no account, no trading, no sending - custody only."))
         val pw = field("Vault password", secret = true)

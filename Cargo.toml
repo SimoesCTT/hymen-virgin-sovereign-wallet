@@ -1,20 +1,20 @@
 [package]
-name = "hymn-virgin-wallet"
+name = "hymen-virgin-sovereign-wallet"
 version = "1.0.0"
 edition = "2021"
-description = "Hymn Virgin Wallet - offline encrypted vault for seed phrases, keys and passwords. No cloud, no network, no trading. Rust core, Kotlin Android, Linux CLI. Pro US$9/month."
+description = "HYMEN Virgin Sovereign Wallet - offline encrypted vault for seed phrases, keys and passwords. No cloud, no network, no trading. Rust core, Kotlin Android, Linux CLI. Pro US$9/month."
 license = "LicenseRef-Source-Available-1.0"
-homepage = "https://simoesctt.github.io/hymn-virgin-wallet/"
-repository = "https://github.com/SimoesCTT/hymn-virgin-wallet"
+homepage = "https://simoesctt.github.io/hymen-virgin-sovereign-wallet/"
+repository = "https://github.com/SimoesCTT/hymen-virgin-sovereign-wallet"
 keywords = ["wallet","vault","offline","encryption","self-custody"]
 categories = ["command-line-utilities","cryptography"]
 
 [[bin]]
-name = "hymn-wallet"
+name = "hymen-wallet"
 path = "src/main.rs"
 
 [dependencies]
-hymn-wallet-core = { path = "core" }
+hymen-wallet-core = { path = "core" }
 
 [profile.release]
 opt-level = 3

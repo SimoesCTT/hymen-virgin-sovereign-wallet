@@ -1,8 +1,8 @@
-# Hymn Virgin Wallet
+# HYMEN Virgin Sovereign Wallet
 
-![Hymn Virgin Wallet](docs/cover.png)
+![HYMEN Virgin Sovereign Wallet](docs/cover.png)
 
-**Virgin: untouched by any network. Hymn: your keys, your device.**
+**Unbroken. Untouched. Sovereign. Virgin: untouched by any network; sovereign: your keys, your device.**
 
 An offline, encrypted vault for the secrets you already hold - seed phrases,
 private keys, passwords and recovery notes. Android app (Kotlin + Rust core)
@@ -17,7 +17,7 @@ and a Linux CLI from the same Rust vault engine.
   derivation, ChaCha20 encryption, HMAC-SHA256 encrypt-then-MAC integrity.
   The Rust core is std-only with zero dependencies, so the entire crypto
   path is auditable in `core/src/lib.rs`.
-- **Same vault format** on phone and Linux: back up the encrypted `.hvw`
+- **Same vault format** on phone and Linux: back up the encrypted `.hvsw`
   file anywhere; it still needs your password.
 
 ## Custody warning - read this
@@ -40,21 +40,21 @@ scam, full stop.
 
 ```sh
 cargo build --release
-./target/release/hymn-wallet init
-printf 'alpha bravo charlie ...' | ./target/release/hymn-wallet add "Cold seed" seed-phrase
-./target/release/hymn-wallet list
-./target/release/hymn-wallet show "Cold seed"
-./target/release/hymn-wallet backup ~/vault-backup.hvw
-./target/release/hymn-wallet unlock HVWyyyymm-XXXX-XXXX-XXXX
+./target/release/hymen-wallet init
+printf 'alpha bravo charlie ...' | ./target/release/hymen-wallet add "Cold seed" seed-phrase
+./target/release/hymen-wallet list
+./target/release/hymen-wallet show "Cold seed"
+./target/release/hymen-wallet backup ~/vault-backup.hvsw
+./target/release/hymen-wallet unlock HVSWyyyymm-XXXX-XXXX-XXXX
 ```
 
-Password via prompt or `HVW_PASSWORD`; vault path via `--vault` or
-`HVW_VAULT` (default `~/.hymn-virgin-wallet/vault.hvw`, mode 0600).
+Password via prompt or `HVSW_PASSWORD`; vault path via `--vault` or
+`HVSW_VAULT` (default `~/.hymen-virgin-sovereign-wallet/vault.hvsw`, mode 0600).
 
 ## Android
 
 Download the signed APK from
-[Releases](https://github.com/SimoesCTT/hymn-virgin-wallet/releases).
+[Releases](https://github.com/SimoesCTT/hymen-virgin-sovereign-wallet/releases).
 The app locks itself when you leave it, and `allowBackup` is off so Android
 cloud backup cannot copy your vault.
 
