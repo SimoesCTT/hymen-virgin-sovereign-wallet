@@ -32,9 +32,7 @@ scam, full stop.
 ## Free and Pro
 
 - **Free:** 10 entries, full encryption, backup export.
-- **Pro US$9/month:** unlimited entries. Email amexsimoes@gmail.com to
-  subscribe; your monthly unlock code arrives by email and is checked
-  offline. No account is created.
+- **Pro US$9/month:** unlimited entries. [Subscribe via Stripe](https://buy.stripe.com/8x214gaqPd0l6VHee7bbG0J); your monthly unlock code arrives by email and is checked offline. No account is created.
 
 ## Linux CLI
 
